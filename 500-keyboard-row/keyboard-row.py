@@ -12,5 +12,6 @@ class Solution(object):
                 res.append(i)
             elif all(c in r3 for c in w):
                 res.append(i)
+
         return res
         
