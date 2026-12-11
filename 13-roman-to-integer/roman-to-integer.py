@@ -13,8 +13,6 @@ class Solution(object):
         for i in range(len(s)):
             if i+1<len(s) and d[s[i]]<d[s[i+1]]:
                 t-=d[s[i]]
-            else :
+            else:
                 t+=d[s[i]]
-        return t
-
-        
+        return t      
